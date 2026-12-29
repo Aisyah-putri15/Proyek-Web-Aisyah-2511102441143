@@ -1,0 +1,191 @@
+:root {
+  --tinta: #1d2b36;
+  --hijau: #1f5c4d;
+  --kertas: #f3f6f4;
+  --merah: #a33434;
+  --garis: #cdd8d3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--kertas);
+  color: var(--tinta);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px;
+  background: var(--hijau);
+  color: #fff;
+  border-bottom: 6px solid #d9a441;
+}
+
+header strong {
+  font: 700 1.4rem Georgia, serif;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+nav a {
+  color: #fff;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 0.85rem;
+}
+
+a {
+  color: var(--hijau);
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid var(--garis);
+  border-radius: 4px;
+  max-width: 100%;
+}
+
+button,
+.tombol {
+  display: inline-block;
+  background: var(--hijau);
+  color: #fff;
+  border: 0;
+  padding: 9px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bahaya {
+  background: var(--merah);
+}
+
+.kartu {
+  display: grid;
+  gap: 12px;
+  max-width: 440px;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid var(--garis);
+  margin-bottom: 24px;
+}
+
+.kartu label {
+  display: grid;
+  gap: 4px;
+}
+
+.baris {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.rak {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+article {
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-left: 6px solid var(--hijau);
+  padding: 12px;
+}
+
+article img,
+.kosong {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.kosong {
+  display: grid;
+  place-items: center;
+  background: var(--garis);
+}
+
+article h2 {
+  font-size: 1.05rem;
+}
+
+td form,
+article form {
+  display: inline;
+}
+
+.geser {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid var(--garis);
+}
+
+.pesan {
+  background: #fdf0d5;
+  padding: 10px 14px;
+}
+
+@media (max-width:600px) {
+  header {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  .baris > * {
+    width: 100%;
+  }
+
+  .kartu {
+    max-width: none;
+  }
+}
